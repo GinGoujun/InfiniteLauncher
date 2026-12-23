@@ -6,7 +6,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=38bdf8&style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-34d399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
-[![Size](https://img.shields.io/badge/%E5%AE%89%E8%A3%85%E5%8C%85-1.53%20MB-818cf8?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Size](https://img.shields.io/badge/%E5%AE%89%E8%A3%85%E5%8C%85-1.63%20MB-818cf8?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Languages](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-5%20%E7%A7%8D%E8%AF%AD%E8%A8%80-ec4899?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Signature](https://img.shields.io/badge/%E7%AD%BE%E5%90%8D-%E6%AD%A3%E5%BC%8F%E7%89%88%E6%97%A0%E6%8D%9F%E5%8D%87%E7%BA%A7-f59e0b?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 
@@ -16,14 +16,14 @@
 
 ---
 
-## 🆕 最新版本 v0.9 亮点
+## 🆕 最新版本 v1.0 亮点
 
-> **v0.9 正式版**重磅升级 Liquid Glass 光学与弹性体验、中国气象局地面实况天气与自定义城市功能，支持 `v0.4+` 直接无损覆盖升级 → [查看完整更新日志](https://github.com/GinGoujun/InfiniteLauncher/releases/tag/v0.9)
+> **v1.0 正式版**迎来里程碑式视觉与交互进化：全新极简扁平「∞」图标、清透水晶 Liquid Glass 浅色壁纸自适应护字、360° 自定义 RGB 圆形取色盘、默认焦距距离调节与小部件落点预选框全面上线，支持 `v0.4+` 直接无损覆盖升级 → [查看完整更新日志](https://github.com/GinGoujun/InfiniteLauncher/releases/tag/v1.0)
 
-- **💧 三合一融合版 Apple Liquid Glass 引擎**：融合球冠圆弧物理透镜折射（中心清透不扭字、弧边优雅折射）、固定 `55%` 果冻弹性拉伸与回弹以及 `20%` 细腻色散；底部水滴按钮同步同源光学与发丝级精细高光边，并与设置面板**分开独立调节**「磨砂模糊（最高 `80 dp` / `60 dp`） / 弧边厚度 / 饱和度」3 项核心参数。
-- **🫧 全界面玻璃控件统一 & 零误触手势重构**：开关升级为真折射透明放大液滴玻璃开关；全面补齐桌面组件面板、系统小部件选择器、搜索框、音乐/天气/便签弹窗等全界面 Liquid Glass 材质；重构按钮/滑块/开关/分段条手势方向锁，上下划屏丝滑不误触；加强主页搜索浮层防重影磨砂模糊。
-- **⛅ 国内实况天气精度升级 & 长按自定义城市**：优先直连中国气象局/腾讯地面实况观测站；长按天气小部件左上角新增 **`📍`** 城市设置入口，支持搜索全国省/市/区县实时精准锁定（含 30 个热门城市一键直选与自动定位切回）；去除 `2×2` 天气多余装饰外圈。
-- **🎵 音乐 & 时钟小部件精修**：优化圆形 `3×2` 音乐小部件三键安全边距与点击热区；统一 `2×2` / `3×2` / `4×2` 数字时钟的日期文字配色；精简底部按钮材质选项为 `Liquid Glass` 与 `高斯模糊`。
+- **✨ 全新极简扁平「∞」应用图标**：瑞士极简清透冷白底（`#F4F7FB`）搭配深邃墨蓝至钴海蓝无缝渐变断口无限丝带，完整适配圆角矩形、圆形及 Android 13+ Monochrome 单色主题图标。
+- **💧 清透水晶 Liquid Glass + 浅色壁纸自适应护字**：采用高透水晶球冠圆弧折射（默认磨砂 `28 dp`、弧边 `24 dp`、折射 `28 dp`、45% 细腻彩虹色散、128% 鲜活提亮与 `55%` 果冻弹性回弹）；新增**像素级亮区自适应压暗 + 免权限系统/相册壁纸明暗实时检测**，深色壁纸保持晶莹发光水晶，浅色壁纸自动叠加柔和烟熏玻璃与立体文字投影，白字清晰锐利；修复系统壁纸低磨砂透明透出问题。
+- **🎨 全主题自由取色 + 360° 自定义 RGB 圆形色盘**：Liquid Glass 与 Material You 双主题均支持自由切换强调色；在「壁纸动态」与 6 套精选配色之外，新增第 8 格 **「自定义」交互式 RGB 圆形色盘 + 亮度微调滑条 + `#RRGGBB` 实时色码**，拖动选色全界面与开关/进度条色彩实时同步。
+- **🔭 默认焦距距离设置 & 小部件拖放预选框**：网格布局新增「默认焦距距离（`68% ~ 135%`）」透视调节，主页复位、双击缩放与启动加载全流程联动；拖动已有小部件或从组件面板拖出时，网格实时高亮显示预计落点范围框（自动同步圆/方风格）；底部左右快捷应用图标精确居中对称。
 
 ---
 
@@ -37,7 +37,7 @@
       <h3>💧 Apple Liquid Glass 真实折射光学风格</h3>
       <ul>
         <li><b>真·背景像素采样折射</b>：Android 13+ 采用 AGSL GPU 着色器实时采样屏幕背后的桌面图标与壁纸像素，呈现出接近真实凸透镜的边缘折射弯曲、RGB 棱镜色散、色彩鲜活度提亮与双弧镜面高光。</li>
-        <li><b>3 项核心光学参数独立精调</b>：设置面板与底部液态按钮<b>分开独立调节</b>——<b>磨砂模糊（面板最高 80dp / 按钮最高 60dp）、弧边厚度、饱和度</b>，内置定稿黄金参数（<b>55% 果冻弹性</b>、<b>20% 细腻色散</b>）并支持一键恢复推荐参数。</li>
+        <li><b>3 项核心光学参数独立精调</b>：设置面板与底部液态按钮<b>分开独立调节</b>——<b>磨砂模糊（默认 28dp，最高 80dp）、弧边厚度、饱和度</b>，内置清透水晶黄金配方（<b>55% 果冻弹性</b>、<b>45% 细腻色散</b>）与<b>浅色壁纸自适应护字</b>，并支持一键恢复推荐参数。</li>
         <li><b>全界面材质统一与零误触果冻交互</b>：设置抽屉、桌面组件面板、底部水滴分裂按钮、底部应用铭牌、顶部搜索球、防重影应用搜索浮层、文件夹展开面板及音乐/天气/便签等全部弹窗全面同步玻璃材质；开关升级为<b>真玻璃透明放大液滴开关</b>，分段条与滑块升级为<b>果冻弹簧拖动 + 方向锁防误触交互</b>。</li>
       </ul>
     </td>
@@ -45,7 +45,7 @@
       <h3>🎨 Material You 极简多色风格</h3>
       <ul>
         <li><b>现代极简卡片美学</b>：大圆角柔和层次与清晰信息分组，兼顾高可读性与轻盈克制的视觉秩序，桌面设置与桌面组件面板风格高度统一。</li>
-        <li><b>7 套精选 Material 主题配色</b>：内置多套 Material Design 经典配色方案，支持手动一键切换，按钮、滑块、选中态与高亮元素全局联动换色。</li>
+        <li><b>全主题自由取色 + 360° RGB 圆形色盘</b>：支持跟随壁纸动态取色、6 套精选配色以及第 8 格<b>自定义 RGB 圆形色盘 + 亮度滑条</b>，Material You 与 Liquid Glass 双主题下按钮、进度条、开关开启态全局统一联动换色。</li>
         <li><b>实时透视调参体验</b>：拖动图标大小、壁纸模糊强度、壁纸透明度等滑块时，设置面板自动触发「实时透视预览」柔和隐去，松手即刻复原，所见即所得。</li>
       </ul>
     </td>
@@ -153,7 +153,7 @@
 - **🔍 智能应用搜索、多语言与极速体验**：
   - 支持拼音首字母权重置顶、右侧字母索引与列表双向联动高亮；
   - 内置首次启动 3 步沉浸式引导与 5 种界面语言（简中 / 繁中 / EN / 日本語 / 한국어）；
-  - 安装包仅 **1.53 MB**，具备多核并发加载 + WebP 二级缓存秒出图标、0 延迟解锁聚拢动效、未读小红点角标、全局统一描边/光影自定义、第三方图标包（Nova / ADW）与设置内一键检查 GitHub 更新。
+  - 安装包仅 **1.63 MB**，具备多核并发加载 + WebP 二级缓存秒出图标、0 延迟解锁聚拢动效、未读小红点角标、全局统一描边/光影自定义、第三方图标包（Nova / ADW）与设置内一键检查 GitHub 更新。
 
 ---
 
