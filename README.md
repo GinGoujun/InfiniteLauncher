@@ -1,193 +1,235 @@
 <div align="center">
 
+**简体中文** · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+<br/>
+
+<img src="assets/app_icon.png" width="112" height="112" alt="无限启动器 Infinite Launcher 图标" />
+
 # 无限启动器 · Infinite Launcher
 
-**一块支持广角缩放、陀螺仪空间选应用、Apple Liquid Glass 真折射 × Material You 双界面风格，并可自由切换圆形/矩形与蜂窝/方阵排布的 120Hz 无限画布 Android 桌面启动器**
+**无分页、无限延伸的蜂窝 / 方阵画布 Android 桌面启动器**  
+*双指缩放全景星海 · 陀螺仪倾斜盲选 · 清透水晶 Liquid Glass 光学引擎 · Material You 双主题 · 5 种界面语言*
 
-[![Latest Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=38bdf8&style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-34d399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
-[![Size](https://img.shields.io/badge/%E5%AE%89%E8%A3%85%E5%8C%85-1.63%20MB-818cf8?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
-[![Languages](https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-5%20%E7%A7%8D%E8%AF%AD%E8%A8%80-ec4899?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
-[![Signature](https://img.shields.io/badge/%E7%AD%BE%E5%90%8D-%E6%AD%A3%E5%BC%8F%E7%89%88%E6%97%A0%E6%8D%9F%E5%8D%87%E7%BA%A7-f59e0b?style=for-the-badge)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=Latest%20Release&color=0ea5e9&style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Android](https://img.shields.io/badge/Android-10%2B%20(Liquid%20Glass%2013%2B)-22c55e?style=flat-square&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases)
+[![Size](https://img.shields.io/badge/APK-~1.63%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Languages](https://img.shields.io/badge/Languages-5%20(简%2F繁%2FEN%2F日%2F韩)-f59e0b?style=flat-square)](#多语言支持)
+[![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[📥 前往 GitHub Releases 下载](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [☁️ 123云盘](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) · [☁️ 百度网盘](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) · [☁️ 夸克网盘](https://pan.quark.cn/s/2ae201b7d08f)
+[立即下载 v1.0 正式版](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [动态实机演示](#实机动态演示) · [双主题视觉系统](#双主题视觉系统liquid-glass--material-you) · [多形态画布](#百变形态与排布方式) · [国内高速网盘](#下载与安装)
 
 </div>
 
 ---
 
-## 🆕 最新版本 v1.0 亮点
+## 为什么做无限启动器？
 
-> **v1.0 正式版**迎来里程碑式视觉与交互进化：全新极简扁平「∞」图标、清透水晶 Liquid Glass 浅色壁纸自适应护字、360° 自定义 RGB 圆形取色盘、默认焦距距离调节与小部件落点预选框全面上线，支持 `v0.4+` 直接无损覆盖升级 → [查看完整更新日志](https://github.com/GinGoujun/InfiniteLauncher/releases/tag/v1.0)
+传统 Android 桌面被锁死在「左右翻页 + 底部 Dock」的二维抽屉里。**无限启动器（Infinite Launcher）** 用一整块 **360° 自由延伸的无限空间画布** 取代分页概念：
 
-- **✨ 全新极简扁平「∞」应用图标**：瑞士极简清透冷白底（`#F4F7FB`）搭配深邃墨蓝至钴海蓝无缝渐变断口无限丝带，完整适配圆角矩形、圆形及 Android 13+ Monochrome 单色主题图标。
-- **💧 清透水晶 Liquid Glass + 浅色壁纸自适应护字**：采用高透水晶球冠圆弧折射（默认磨砂 `28 dp`、弧边 `24 dp`、折射 `28 dp`、45% 细腻彩虹色散、128% 鲜活提亮与 `55%` 果冻弹性回弹）；新增**像素级亮区自适应压暗 + 免权限系统/相册壁纸明暗实时检测**，深色壁纸保持晶莹发光水晶，浅色壁纸自动叠加柔和烟熏玻璃与立体文字投影，白字清晰锐利；修复系统壁纸低磨砂透明透出问题。
-- **🎨 全主题自由取色 + 360° 自定义 RGB 圆形色盘**：Liquid Glass 与 Material You 双主题均支持自由切换强调色；在「壁纸动态」与 6 套精选配色之外，新增第 8 格 **「自定义」交互式 RGB 圆形色盘 + 亮度微调滑条 + `#RRGGBB` 实时色码**，拖动选色全界面与开关/进度条色彩实时同步。
-- **🔭 默认焦距距离设置 & 小部件拖放预选框**：网格布局新增「默认焦距距离（`68% ~ 135%`）」透视调节，主页复位、双击缩放与启动加载全流程联动；拖动已有小部件或从组件面板拖出时，网格实时高亮显示预计落点范围框（自动同步圆/方风格）；底部左右快捷应用图标精确居中对称。
+- **一眼尽览全部应用**：双击桌面或双指捏合，近百枚图标瞬间收束为璀璨广角星海；默认焦距支持在设置中自由调节。
+- **单手陀螺仪空间直达**：长按底部液态按钮触发广角全景，轻倾手腕即可用动态选框瞄准任意角落的应用或小部件，松手瞬间启动，上滑丝滑取消。
+- **清透水晶 Liquid Glass × Material You 双引擎**：基于 Android 13+ AGSL `RuntimeShader` 物理球冠折射与细腻彩虹色散，融合果冻弹性交互与 **360° 自定义 RGB 圆形色盘**；同时保留零延迟的极简 Material You 动态取色主题，一键秒切。
+- **极致轻量无广告**：单包仅 **~1.63 MB**，无联网广告、无后台驻留、零多余权限。
 
 ---
 
-## 🌈 双重界面风格：Liquid Glass × Material You
+## 实机动态演示
 
-启动器提供两套截然不同的视觉体系，可在「系统与关于 → 桌面设置界面主题」及「底部液态按钮 → 光学材质」中自由切换与组合：
+> 以下全部由 **v1.0 正式版** 真机/硬件渲染环境实录，展示 75+ 应用图标下的丝滑流畅度与真实光学折射：
 
+<div align="center">
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <h3>💧 Apple Liquid Glass 真实折射光学风格</h3>
-      <ul>
-        <li><b>真·背景像素采样折射</b>：Android 13+ 采用 AGSL GPU 着色器实时采样屏幕背后的桌面图标与壁纸像素，呈现出接近真实凸透镜的边缘折射弯曲、RGB 棱镜色散、色彩鲜活度提亮与双弧镜面高光。</li>
-        <li><b>3 项核心光学参数独立精调</b>：设置面板与底部液态按钮<b>分开独立调节</b>——<b>磨砂模糊（默认 28dp，最高 80dp）、弧边厚度、饱和度</b>，内置清透水晶黄金配方（<b>55% 果冻弹性</b>、<b>45% 细腻色散</b>）与<b>浅色壁纸自适应护字</b>，并支持一键恢复推荐参数。</li>
-        <li><b>全界面材质统一与零误触果冻交互</b>：设置抽屉、桌面组件面板、底部水滴分裂按钮、底部应用铭牌、顶部搜索球、防重影应用搜索浮层、文件夹展开面板及音乐/天气/便签等全部弹窗全面同步玻璃材质；开关升级为<b>真玻璃透明放大液滴开关</b>，分段条与滑块升级为<b>果冻弹簧拖动 + 方向锁防误触交互</b>。</li>
-      </ul>
+    <td align="center" width="33%">
+      <img src="assets/demo_wide_zoom.gif" width="240" alt="广角星海自由缩放演示" />
+      <br/>
+      <b>广角缩放 · 自由漫游</b>
+      <br/>
+      <sub>双击 / 双指捏合丝滑切换近景与广角星海，边缘图标随景深自然缩放</sub>
     </td>
-    <td valign="top" width="50%">
-      <h3>🎨 Material You 极简多色风格</h3>
-      <ul>
-        <li><b>现代极简卡片美学</b>：大圆角柔和层次与清晰信息分组，兼顾高可读性与轻盈克制的视觉秩序，桌面设置与桌面组件面板风格高度统一。</li>
-        <li><b>全主题自由取色 + 360° RGB 圆形色盘</b>：支持跟随壁纸动态取色、6 套精选配色以及第 8 格<b>自定义 RGB 圆形色盘 + 亮度滑条</b>，Material You 与 Liquid Glass 双主题下按钮、进度条、开关开启态全局统一联动换色。</li>
-        <li><b>实时透视调参体验</b>：拖动图标大小、壁纸模糊强度、壁纸透明度等滑块时，设置面板自动触发「实时透视预览」柔和隐去，松手即刻复原，所见即所得。</li>
-      </ul>
+    <td align="center" width="33%">
+      <img src="assets/demo_gyro_select.gif" width="240" alt="陀螺仪倾斜选应用演示" />
+      <br/>
+      <b>陀螺仪倾斜 · 单手盲选</b>
+      <br/>
+      <sub>长按底部按钮唤出广角，微倾手腕瞄准应用或小部件，松手直达、上滑取消</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/demo_liquid_glass.gif" width="240" alt="Liquid Glass 与 RGB 色盘演示" />
+      <br/>
+      <b>Liquid Glass × 360° RGB 色盘</b>
+      <br/>
+      <sub>物理球冠折射玻璃 + 360° 圆形色盘实时全界面换色 + 液滴滑块联动</sub>
     </td>
   </tr>
 </table>
-
-> 💡 **自由混搭**：桌面设置界面主题（Liquid Glass / Material You）与底部液态按钮材质（Liquid Glass / 高斯模糊）均支持独立定制，可随壁纸与个人审美灵活搭配。
+</div>
 
 ---
 
-## 🎬 核心亮点实机演示
+## 双主题视觉系统（Liquid Glass × Material You）
 
-> 默认采用**经典圆形图标 + 蜂窝星海排布**，双动图直击核心体验：**广角缩放** 与 **陀螺仪空间选应用**
+无限启动器内置两套完整且独立的桌面设置与面板视觉体系，可在「系统与关于」中实时切换：
+
+- **清透水晶 Liquid Glass（推荐 · Android 13+）**：
+  - 物理级球冠边缘折射（中心清透无畸变、四周真实彩虹色散）+ `28 dp` 丝滑背景磨砂 + `24 dp` 玻璃弧边厚度 + `128%` 鲜活通透提亮，三大光学参数均支持实时微调与一键恢复推荐值。
+  - **浅色壁纸自适应护字引擎**：实时感知系统壁纸 / 相册壁纸明暗，在浅色背景下自动压暗亮区并叠加柔光阴影，既保持玻璃晶莹通透，又确保白色文字与开关清晰锐利。
+  - **360° 自定义 RGB 圆形色盘**：除动态取色与 6 款 Material Design 精选配色外，第 8 格「自定义」内置 360° 圆形色盘 + 亮度（V）滑条 + `#RRGGBB` 实时色码，滑块进度条、开关开启色与焦点按钮主色完全统一。
+- **Material You 极简卡片（全版本兼容）**：
+  - 经典深色磨砂层次、高对比度微动效卡片与壁纸动态取色，清爽克制、零性能负担。
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/shot_liquid_glass_settings.png" width="240" alt="清透水晶 Liquid Glass 设置面板" />
+      <br/>
+      <b>清透水晶 Liquid Glass</b>
+      <br/>
+      <sub>28dp 磨砂 · 24dp 弧边 · 128% 饱和度实时折射</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/shot_rgb_color_wheel.png" width="240" alt="360度自定义RGB圆形色盘" />
+      <br/>
+      <b>360° 自定义 RGB 色盘</b>
+      <br/>
+      <sub>全色域自由取色 + 亮度滑条 + 实时 Hex 色码</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/shot_material_you.png" width="240" alt="Material You 极简主题" />
+      <br/>
+      <b>Material You 极简卡片</b>
+      <br/>
+      <sub>高对比深色层次 · 流畅轻量全机型兼容</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 百变形态与排布方式
+
+打破单一桌面形态！默认采用视觉张力极强的 **经典圆形 + 蜂窝星海**，可随时在设置中自由组合图标形状、排列网格、大小、间距、描边与中心放大光影：
+
+- **经典圆形 ↔ 圆角方形**：图标、文件夹、桌面小部件与底部陀螺仪瞄准选框全部同步变形。
+- **蜂窝错位排布 ↔ 齐整方阵排布**：自由切换灵动六边形蜂窝星海或秩序感拉满的经典方阵。
+- **一键同色花瓣整理**：自动提取应用图标主色调，将同色系图标按「花瓣」方位聚拢成彩虹星盘（已固定图标与 `2×2` 大图标保持原位不动）。
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="assets/shot_circle_home.png" width="190" alt="经典圆形蜂窝主页" />
+      <br/>
+      <b>经典圆形 · 蜂窝</b>
+      <br/>
+      <sub>默认高颜值形态</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/shot_circle_wide.png" width="190" alt="广角全景星海" />
+      <br/>
+      <b>广角全景星海</b>
+      <br/>
+      <sub>百枚应用一屏尽览</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/shot_squircle_hex.png" width="190" alt="圆角方形蜂窝" />
+      <br/>
+      <b>圆角方形 · 蜂窝</b>
+      <br/>
+      <sub>小部件与图标同步变形</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/shot_circle_square_grid.png" width="190" alt="经典圆形齐整方阵" />
+      <br/>
+      <b>经典圆形 · 方阵</b>
+      <br/>
+      <sub>横平竖直秩序感</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 1:1 精密内置组件与系统小部件
+
+长按桌面空白处即可呼出 **Liquid Glass 1:1 真实渲染组件抽屉**——在面板内点选 `2×2` / `3×2` / `4×2` 尺寸即可实时看到真实外观，长按卡片直接拖放到无限画布任意位置，拖动时自动吸附预览选框，并随近景 / 广角丝滑缩放：
 
 <div align="center">
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/demo_wide_zoom.gif" width="300" alt="近景与广角缩放实机演示" />
-      <br />
-      <b>🔭 丝滑广角缩放 · 全景一览无余</b>
-      <br />
-      <sub>轻点底部液态按钮或双击桌面一键拉远至浩瀚星海，点哪放大到哪，小部件文字 100% 同步等比缩放</sub>
+      <img src="assets/shot_widgets.png" width="260" alt="Liquid Glass 桌面组件面板" />
+      <br/>
+      <b>1:1 实时预览桌面组件抽屉</b>
+      <br/>
+      <sub>支持内置精密组件与 Android 系统原生小部件</sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/demo_gyro_select.gif" width="300" alt="陀螺仪空间瞄准选应用实机演示" />
-      <br />
-      <b>🧭 长按陀螺仪选应用 · 倾斜即达</b>
-      <br />
-      <sub>长按底部按钮进入广角体感瞄准，轻倾手机用动态选框精准锁定图标或小部件，松手瞬间打开（上滑取消）</sub>
+      <img src="assets/shot_gyro_aim.png" width="260" alt="陀螺仪动态选框瞄准" />
+      <br/>
+      <b>陀螺仪动态选框瞄准</b>
+      <br/>
+      <sub>选框形状同步圆形/方形，精准锁定图标与小部件</sub>
     </td>
   </tr>
 </table>
 </div>
 
----
-
-## 🎨 图标形态与排布自由切换
-
-默认呈现**经典圆形图标 + 蜂窝错位排布**，在设置中随时一键切换 **经典圆形 / 圆角矩形图标** 以及 **蜂窝错位 / 齐整方阵排列**（同步作用于文件夹与内置精密小部件）：
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="assets/shot_circle_home.png" width="200" alt="默认经典圆形与蜂窝排布" />
-      <br />
-      <sub><b>默认经典圆形 · 蜂窝排布</b><br/>中心呼吸放大 · 边缘柔顺收缩</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/shot_squircle_hex.png" width="200" alt="圆角矩形图标与蜂窝排布" />
-      <br />
-      <sub><b>圆角矩形 · 蜂窝排布</b><br/>一键切换方形图标与卡片风小部件</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/shot_circle_square_grid.png" width="200" alt="经典圆形与齐整方阵排布" />
-      <br />
-      <sub><b>经典圆形 · 齐整方阵</b><br/>规整纵横网格，丝滑无缝变形</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/shot_circle_wide.png" width="200" alt="经典圆形广角星海全景" />
-      <br />
-      <sub><b>广角星海全景</b><br/>70+ 图标一屏尽收眼底</sub>
-    </td>
-  </tr>
-</table>
-</div>
+- **数字时钟 / 表盘时钟**：独立双样式，`2×2` / `3×2` / `4×2` 多尺寸自由摆放。
+- **黑胶音乐播放器**：同步系统媒体控制（上一曲 / 播放暂停 / 下一曲），播放时黑胶唱片平滑转动；长按左上角可自定义绑定默认音乐 App。
+- **实时天气组件**：每 10 分钟静默刷新，支持定位自动获取与长按左上角手动搜索绑定任意城市，显示当前温度、体感温度、湿度与风力。
+- **电池仪表盘 & 今日速记**：实时展示电量、温度与电压；轻点即可随时编辑待办清单。
+- **系统原生小部件**：无缝支持第三方 App 提供的 Android 原生 `AppWidget`。
 
 ---
 
-## 🧩 极简组件面板与实时透视设置
+## 核心手势与交互速查
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/shot_widgets.png" width="215" alt="1:1 真实渲染桌面组件预览" />
-      <br />
-      <sub><b>1:1 真实组件预览 + 自选尺寸</b><br/>黑胶音乐、数字/表盘时钟、精准天气、电量、便签长按拖出</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/shot_settings.png" width="215" alt="Liquid Glass 与 Material You 双主题设置" />
-      <br />
-      <sub><b>Liquid Glass / Material You 双主题</b><br/>7 项光学滑块实时调参 · 拖动自动透视桌面</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/shot_gyro_aim.png" width="215" alt="陀螺仪圆形选框精准瞄准" />
-      <br />
-      <sub><b>随形态切换的动态瞄准框</b><br/>圆图标配圆选框、方图标配方选框，支持选小部件</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-## ✨ 更多特性
-
-- **🎵 内置 6 款精密小部件 + 系统原生小部件**：
-  - 新增 **黑胶音乐播放器**（支持播控与唱片旋转、长按自定义默认音乐 App），搭配数字时钟、表盘时钟、10 分钟主动定位精准天气、电池电量、今日速记，并完整支持第三方系统小部件。
-- **📐 原生级拖拽、2×2 超级大图标与同色花瓣排布**：
-  - 图标、文件夹与小部件统一 250ms 停留让位逻辑，支持双手协同拖图标滑画布；
-  - 长按图标四角快捷操作：**固定锁位 📌 / 卸载 ✕ / 应用信息 ⓘ / 拖拉或轻点放大成 `2×2` 大图标 ⤡**；
-  - 文件夹支持点击标题直接重命名；一键「🌸 同颜色花瓣分布」按图标主色调排布成 8 瓣放射花海。
-- **🔍 智能应用搜索、多语言与极速体验**：
-  - 支持拼音首字母权重置顶、右侧字母索引与列表双向联动高亮；
-  - 内置首次启动 3 步沉浸式引导与 5 种界面语言（简中 / 繁中 / EN / 日本語 / 한국어）；
-  - 安装包仅 **1.63 MB**，具备多核并发加载 + WebP 二级缓存秒出图标、0 延迟解锁聚拢动效、未读小红点角标、全局统一描边/光影自定义、第三方图标包（Nova / ADW）与设置内一键检查 GitHub 更新。
-
----
-
-## 🕹️ 常用手势速查
-
-| 手势操作 | 触发效果 |
+| 手势 / 操作 | 触发效果 |
 | :--- | :--- |
-| **双击桌面任意处 / 点按底部按钮** | 在近景与广角全景间丝滑切换（广角下再次点按底部按钮一键回中） |
-| **长按底部按钮** | 开启广角陀螺仪空间瞄准，轻倾手机锁定目标松手直达（上滑取消） |
-| **长按桌面空白处** | 弹出极简「桌面组件」面板（1:1 真预览、自选尺寸长按拖出、直达桌面设置） |
-| **长按桌面图标** | 激活四角快捷操作（固定 / 卸载 / 应用信息 / `2×2` 大图标），拖至他图标核心区合并文件夹 |
-| **长按音乐小部件左上角 `♪`** | 自定义点击该音乐小部件时默认打开的音乐 App |
-| **长按天气小部件左上角 `📍`** | 自定义天气城市（支持全国省/市/区县实时搜索、30 个热门城市直选或自动定位） |
-| **点击展开后的文件夹标题** | 内联重命名文件夹并自动持久化保存 |
-| **双手协同** | 一指按住图标或小部件拖动时，另一指可自由平移无限画布 |
-| **拖动设置滑块 / 开关 / 分段条** | 滑块触发「实时透视预览」，开关与分段选择器支持左右果冻滑动切换 |
+| **单指拖动桌面** | 360° 无限漫游画布，支持橡皮筋动态软边界回弹 |
+| **快速双击桌面 / 双指捏合** | 一键丝滑切换 **近景特写 ↔ 广角全景星海** |
+| **点击底部液态按钮** | 近景时回到默认中心应用；广角时切换视角 |
+| **长按底部液态按钮** | 进入广角 **陀螺仪倾斜瞄准**，松手直接打开，上滑取消 |
+| **长按桌面空白处** | 呼出 **桌面组件抽屉**（右上角一键进入桌面设置） |
+| **长按任意图标** | 进入自由编辑：拖放排布、叠放建文件夹、顶角图钉固定、左下角查看应用信息、右下角拉伸为 `2×2` 大图标、拖至顶部卸载 |
+| **拖动时双指联动** | 一指按住拖拽图标，另一指可同时滑动无限画布跨区摆放 |
+| **顶部半透明搜索球** | 支持中英文首字母检索、右侧 A-Z 字母索引条高亮定位与隐藏策略设置 |
 
 ---
 
-## 📦 下载安装
+## 多语言支持
 
-> 提示：从 `v0.4` 起启用正式 Release 签名，后续版本均支持**直接无损覆盖升级**（不丢失桌面布局与设置）。
+应用内置 **5 种完整界面语言**（默认自动跟随系统语言，在「桌面设置 → 系统与关于 → 界面语言」中切换即刻生效，无需重启）：
 
-| 下载渠道 | 地址 / 说明 | 提取码 |
-| :--- | :--- | :---: |
-| **GitHub Releases（推荐）** | [前往下载最新版 APK](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 无需 |
-| **123云盘** | [点击跳转 123云盘](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | `ginn` |
-| **百度网盘** | [点击跳转百度网盘](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | `ginn` |
-| **夸克网盘** | [点击跳转夸克网盘](https://pan.quark.cn/s/2ae201b7d08f) | 无需 |
+- 简体中文 · 繁體中文 · English · 日本語 · 한국어
 
 ---
 
-## 👤 作者与反馈
+## 下载与安装
+
+- **正式签名版本号**：`v1.0`（固定正式签名，后续所有更新均可直接覆盖安装，保留桌面布局与全部设置）
+- **最低系统要求**：Android 10（API 29）及以上；**Liquid Glass 实时折射效果需 Android 13（API 33）及以上**
+
+| 下载通道 | 链接 | 提取码 / 说明 |
+| :--- | :--- | :--- |
+| **GitHub Releases（推荐）** | [下载 InfiniteLauncher-v1.0-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 官方直连，应用内支持一键检查更新 |
+| **123 云盘** | [点击前往下载](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | 提取码：`ginn` |
+| **百度网盘** | [点击前往下载](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | 提取码：`ginn` |
+| **夸克网盘** | [点击前往下载](https://pan.quark.cn/s/2ae201b7d08f) | 无需提取码，直达下载 |
+
+> **首次安装建议**：安装后打开应用，可跟随全新的首次引导流程一键选择心仪风格并设为系统默认桌面；若需显示图标未读消息小红点，可在设置中授予通知使用权。
+
+---
+
+## 作者与反馈
 
 - **作者**：Gin
-- **邮箱**：`huang_315039795@qq.com`
-- **问题反馈 & 建议**：欢迎在 [Issues](https://github.com/GinGoujun/InfiniteLauncher/issues) 留言或邮件联系！
+- **反馈邮箱**：`huang_315039795@qq.com`
+- **问题反馈 / 建议**：欢迎在 [GitHub Issues](https://github.com/GinGoujun/InfiniteLauncher/issues) 提交 Bug 反馈或新功能建议！
+
+如果喜欢 **无限启动器（Infinite Launcher）**，欢迎点亮右上角一颗 **Star** 支持持续迭代！
