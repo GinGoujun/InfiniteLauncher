@@ -13,11 +13,11 @@
 
 [![Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=Latest%20Release&color=0ea5e9&style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B%20(Liquid%20Glass%2013%2B)-22c55e?style=flat-square&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases)
-[![Size](https://img.shields.io/badge/APK-~1.63%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Size](https://img.shields.io/badge/APK-~1.65%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-5%20(简%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#多語言支援)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[立即下載 v1.0 正式版](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [動態實機演示](#實機動態演示) · [雙主題視覺系統](#雙主題視覺系統liquid-glass--material-you) · [多形態畫布](#百變形態與排布方式) · [雲端硬碟下載](#下載與安裝)
+[立即下載 v1.1 正式版](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [動態實機演示](#實機動態演示) · [雙主題視覺系統](#雙主題視覺系統liquid-glass--material-you) · [多形態畫布](#百變形態與排布方式) · [雲端硬碟下載](#下載與安裝)
 
 </div>
 
@@ -30,7 +30,7 @@
 - **一屏盡覽全部應用程式**：雙擊桌面或雙指捏合，近百枚圖示瞬間收束為璀璨廣角星海；預設焦距亦可於設定中自由調整。
 - **單手陀螺儀空間直達**：長按底部液態按鈕進入廣角全景，輕傾手腕即可透過動態選框瞄準任意角落的應用程式或小工具，放手瞬間啟動，上滑俐落取消。
 - **清透水晶 Liquid Glass × Material You 雙引擎**：基於 Android 13+ AGSL `RuntimeShader` 物理球冠折射與細膩彩虹色散，融合果凍彈性手感與 **360° 自訂 RGB 圓形色盤**；同時保留零負擔的簡約 Material You 動態取色主題，一鍵即時切換。
-- **極致輕量零廣告**：安裝包僅 **~1.63 MB**，無廣告、無背景常駐、無多餘權限要求。
+- **極致輕量零空載功耗**：安裝包僅 **~1.65 MB**，按需喚醒零空載幀引擎（桌面靜置與背景休眠 0% CPU），無廣告、無背景常駐、無多餘權限要求。
 
 ---
 
@@ -212,12 +212,12 @@
 
 ## 下載與安裝
 
-- **正式簽章版本號**：`v1.0`（固定正式金鑰簽章，後續新版本皆可直接覆蓋升級，完整保留桌面配置）
+- **正式簽章版本號**：`v1.1`（固定正式金鑰簽章，後續新版本皆可直接覆蓋升級，完整保留桌面配置）
 - **最低系統需求**：Android 10（API 29）以上；**Liquid Glass 即時折射效果需 Android 13（API 33）以上**
 
 | 下載管道 | 連結 | 提取碼 / 說明 |
 | :--- | :--- | :--- |
-| **GitHub Releases（推薦）** | [下載 InfiniteLauncher-v1.0-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 官方直連，支援應用程式內一鍵檢查更新 |
+| **GitHub Releases（推薦）** | [下載 InfiniteLauncher-v1.1-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 官方直連，支援應用程式內一鍵檢查更新 |
 | **123 雲端硬碟** | [點擊前往下載](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | 提取碼：`ginn` |
 | **百度網盤** | [點擊前往下載](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | 提取碼：`ginn` |
 | **夸克網盤** | [點擊前往下載](https://pan.quark.cn/s/2ae201b7d08f) | 免提取碼，直達下載 |

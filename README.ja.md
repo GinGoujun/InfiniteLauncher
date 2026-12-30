@@ -13,11 +13,11 @@
 
 [![Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=Latest%20Release&color=0ea5e9&style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B%20(Liquid%20Glass%2013%2B)-22c55e?style=flat-square&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases)
-[![Size](https://img.shields.io/badge/APK-~1.63%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Size](https://img.shields.io/badge/APK-~1.65%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-5%20(簡%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#多言語対応)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[v1.0 正式版をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [実機デモ動画](#実機アニメーションデモ) · [デュアルテーマ](#デュアルビジュアルテーマliquid-glass--material-you) · [多彩なレイアウト](#自在なアイコン形状と空間レイアウト) · [ダウンロード先](#ダウンロードとインストール)
+[v1.1 正式版をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [実機デモ動画](#実機アニメーションデモ) · [デュアルテーマ](#デュアルビジュアルテーマliquid-glass--material-you) · [多彩なレイアウト](#自在なアイコン形状と空間レイアウト) · [ダウンロード先](#ダウンロードとインストール)
 
 </div>
 
@@ -30,7 +30,7 @@
 - **全アプリを一望する広角ビュー**：画面をダブルタップまたはピンチ操作するだけで、75 個以上のアイコンが一瞬で広角ギャラクシー表示に収束。デフォルトの焦点距離も設定から自由に調整できます。
 - **片手ジャイロ傾斜エイム**：下部リキッドボタンを長押しして広角ビューを開き、手首を軽く傾けるだけで狙ったアプリやウィジェットに照準をロック。指を離せば即起動、上スワイプでスムーズにキャンセルできます。
 - **クリスタル Liquid Glass × Material You デュアルエンジン**：Android 13+ の AGSL `RuntimeShader` による球冠レンズ屈折・繊細な色収差・ジェリー弾性挙動に加え、**360° カスタム RGB カラーホイール** を搭載。軽快な Material You カードテーマともワンタップで切り替え可能です。
-- **超軽量・広告ゼロ**：APK サイズはわずか **約 1.63 MB**。広告・不要なバックグラウンド常駐は一切ありません。
+- **超軽量・アイドル時ゼロ負荷**：APK サイズはわずか **約 1.65 MB**。静止・バックグラウンド時に完全休止するオンデマンド描画エンジンを搭載し、広告や不要な常駐は一切ありません。
 
 ---
 
@@ -212,12 +212,12 @@
 
 ## ダウンロードとインストール
 
-- **公式署名バージョン**：`v1.0`（固定リリース署名のため、今後のアップデートもレイアウトを保持したまま上書き更新可能）
+- **公式署名バージョン**：`v1.1`（固定リリース署名のため、今後のアップデートもレイアウトを保持したまま上書き更新可能）
 - **対応 OS**：Android 10（API 29）以上（**Liquid Glass リアルタイム光学屈折は Android 13 / API 33 以上**）
 
 | ダウンロード先 | リンク | 備考 |
 | :--- | :--- | :--- |
-| **GitHub Releases（推奨）** | [InfiniteLauncher-v1.0-release.apk をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 公式直リンク・アプリ内更新チェック対応 |
+| **GitHub Releases（推奨）** | [InfiniteLauncher-v1.1-release.apk をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 公式直リンク・アプリ内更新チェック対応 |
 | **123Pan** | [ダウンロードページへ](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | パスコード：`ginn` |
 | **Baidu Netdisk** | [ダウンロードページへ](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | パスコード：`ginn` |
 | **Quark Drive** | [ダウンロードページへ](https://pan.quark.cn/s/2ae201b7d08f) | パスコード不要 |

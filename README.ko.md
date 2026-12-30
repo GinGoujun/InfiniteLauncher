@@ -13,11 +13,11 @@
 
 [![Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=Latest%20Release&color=0ea5e9&style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B%20(Liquid%20Glass%2013%2B)-22c55e?style=flat-square&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases)
-[![Size](https://img.shields.io/badge/APK-~1.63%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Size](https://img.shields.io/badge/APK-~1.65%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-5%20(简%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#다국어-지원)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[v1.0 정식 버전 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [실기 데모](#실기-애니메이션-데모) · [듀얼 테마](#듀얼-비주얼-테마liquid-glass--material-you) · [아이콘 형태 & 배열](#다채로운-아이콘-형태와-공간-배열) · [다운로드 미러](#다운로드-및-설치)
+[v1.1 정식 버전 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [실기 데모](#실기-애니메이션-데모) · [듀얼 테마](#듀얼-비주얼-테마liquid-glass--material-you) · [아이콘 형태 & 배열](#다채로운-아이콘-형태와-공간-배열) · [다운로드 미러](#다운로드-및-설치)
 
 </div>
 
@@ -30,7 +30,7 @@
 - **한눈에 들어오는 광각 갤럭시 뷰**: 화면을 두 번 탭하거나 핀치 줌하면 75개 이상의 앱 아이콘이 순식간에 광각 은하수처럼 펼쳐집니다. 기본 초점 거리도 설정에서 자유롭게 조절할 수 있습니다.
 - **한 손 자이로스코프 에임 실행**: 하단 리퀴드 버튼을 길게 눌러 광각 모드로 전환한 뒤 손목을 살짝 기울이면 조준 링이 원하는 앱이나 위젯을 정확히 겨냥합니다. 손을 떼면 즉시 실행, 위로 밀면 깔끔하게 취소됩니다.
 - **크리스탈 Liquid Glass × Material You 듀얼 엔진**: Android 13+ AGSL `RuntimeShader` 기반 구면 렌즈 굴절, 섬세한 무지개 색수차, 젤리 스프링 탄성 애니메이션과 **360° 커스텀 RGB 컬러 휠** 을 제공하며, 가벼운 Material You 카드 테마와 원탭으로 전환할 수 있습니다.
-- **초경량 · 광고 제로**: APK 용량 단 **~1.63 MB**. 광고, 추적, 불필요한 백그라운드 상주가 전혀 없습니다.
+- **초경량 · 대기 전력 제로**: APK 용량 단 **~1.65 MB**. 정지·백그라운드 시 완전 절전되는 온디맨드 렌더링 엔진을 적용했으며 광고·추적·불필요한 상주가 전혀 없습니다.
 
 ---
 
@@ -212,12 +212,12 @@
 
 ## 다운로드 및 설치
 
-- **공식 서명 버전**: `v1.0` (고정 릴리스 서명 적용 — 향후 모든 업데이트를 레이아웃·설정 유지 상태로 덮어쓰기 설치 가능)
+- **공식 서명 버전**: `v1.1` (고정 릴리스 서명 적용 — 향후 모든 업데이트를 레이아웃·설정 유지 상태로 덮어쓰기 설치 가능)
 - **지원 환경**: Android 10 (API 29) 이상 · **Liquid Glass 실시간 광학 굴절은 Android 13 (API 33) 이상 지원**
 
 | 다운로드 채널 | 링크 | 안내 |
 | :--- | :--- | :--- |
-| **GitHub Releases (추천)** | [InfiniteLauncher-v1.0-release.apk 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 공식 직링크 · 앱 내 원탭 업데이트 확인 지원 |
+| **GitHub Releases (추천)** | [InfiniteLauncher-v1.1-release.apk 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 공식 직링크 · 앱 내 원탭 업데이트 확인 지원 |
 | **123Pan** | [다운로드 바로가기](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | 비밀번호: `ginn` |
 | **Baidu Netdisk** | [다운로드 바로가기](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | 비밀번호: `ginn` |
 | **Quark Drive** | [다운로드 바로가기](https://pan.quark.cn/s/2ae201b7d08f) | 비밀번호 없음 |

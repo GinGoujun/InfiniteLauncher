@@ -13,11 +13,11 @@
 
 [![Release](https://img.shields.io/github/v/release/GinGoujun/InfiniteLauncher?label=Latest%20Release&color=0ea5e9&style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Android](https://img.shields.io/badge/Android-10%2B%20(Liquid%20Glass%2013%2B)-22c55e?style=flat-square&logo=android&logoColor=white)](https://github.com/GinGoujun/InfiniteLauncher/releases)
-[![Size](https://img.shields.io/badge/APK-~1.63%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
+[![Size](https://img.shields.io/badge/APK-~1.65%20MB-6366f1?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-5%20(ZH%2FTW%2FEN%2FJA%2FKO)-f59e0b?style=flat-square)](#multi-language-support)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[Download v1.0 Release](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [Live Demos](#live-demos) · [Dual Visual Themes](#dual-visual-themes-liquid-glass--material-you) · [Layouts & Shapes](#flexible-shapes--spatial-layouts) · [Download Mirrors](#download--installation)
+[Download v1.1 Release](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [Live Demos](#live-demos) · [Dual Visual Themes](#dual-visual-themes-liquid-glass--material-you) · [Layouts & Shapes](#flexible-shapes--spatial-layouts) · [Download Mirrors](#download--installation)
 
 </div>
 
@@ -30,7 +30,7 @@ Traditional Android launchers trap your apps inside flat, paginated grids and ri
 - **See Everything at a Glance**: Double-tap the canvas or pinch to zoom seamlessly between a crisp close-up view and a wide-angle galaxy of 75+ apps—with customizable default focal distance.
 - **One-Handed Gyroscope Aiming**: Press and hold the bottom liquid button to zoom out, tilt your wrist to glide the targeting reticle over any app or widget, release to launch instantly, or slide up to cancel.
 - **Crystal Liquid Glass × Material You Dual Theme**: Powered by Android 13+ AGSL `RuntimeShader` spherical-lens refraction with chromatic dispersion, jelly spring physics, and a **360° custom RGB color wheel**—or switch in one tap to clean, ultra-light Material You cards.
-- **Featherweight & Zero Bloat**: Just **~1.63 MB** APK with zero ads, zero tracking, and zero background drain.
+- **Featherweight & Zero-Idle Power**: Just **~1.65 MB** APK with a demand-driven zero-idle frame engine (0% idle/background CPU), zero ads, zero tracking, and zero background drain.
 
 ---
 
@@ -212,12 +212,12 @@ Includes **5 full built-in UI languages** (follows system locale by default; swi
 
 ## Download & Installation
 
-- **Signed Official Release**: `v1.0` (consistent release keystore—future updates install cleanly over existing data without losing your layout)
+- **Signed Official Release**: `v1.1` (consistent release keystore—future updates install cleanly over existing data without losing your layout)
 - **Requirements**: Android 10 (API 29)+ · **Liquid Glass real-time optical shader requires Android 13 (API 33)+**
 
 | Mirror | Link | Notes |
 | :--- | :--- | :--- |
-| **GitHub Releases (Recommended)** | [Download InfiniteLauncher-v1.0-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | Official direct APK + in-app update checker |
+| **GitHub Releases (Recommended)** | [Download InfiniteLauncher-v1.1-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | Official direct APK + in-app update checker |
 | **123Pan** | [Open Download Link](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | Code: `ginn` |
 | **Baidu Netdisk** | [Open Download Link](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | Code: `ginn` |
 | **Quark Drive** | [Open Download Link](https://pan.quark.cn/s/2ae201b7d08f) | Direct link |
