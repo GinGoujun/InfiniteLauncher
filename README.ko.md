@@ -17,7 +17,7 @@
 [![Languages](https://img.shields.io/badge/Languages-5%20(简%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#다국어-지원)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[v1.1 정식 버전 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [실기 데모](#실기-애니메이션-데모) · [듀얼 테마](#듀얼-비주얼-테마liquid-glass--material-you) · [아이콘 형태 & 배열](#다채로운-아이콘-형태와-공간-배열) · [다운로드 미러](#다운로드-및-설치)
+[v1.2 정식 버전 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [실기 데모](#실기-애니메이션-데모) · [듀얼 테마](#듀얼-비주얼-테마liquid-glass--material-you) · [아이콘 형태 & 배열](#다채로운-아이콘-형태와-공간-배열) · [다운로드 미러](#다운로드-및-설치)
 
 </div>
 
@@ -212,12 +212,12 @@
 
 ## 다운로드 및 설치
 
-- **공식 서명 버전**: `v1.1` (고정 릴리스 서명 적용 — 향후 모든 업데이트를 레이아웃·설정 유지 상태로 덮어쓰기 설치 가능)
+- **공식 서명 버전**: `v1.2` (고정 릴리스 서명 적용 — 향후 모든 업데이트를 레이아웃·설정 유지 상태로 덮어쓰기 설치 가능)
 - **지원 환경**: Android 10 (API 29) 이상 · **Liquid Glass 실시간 광학 굴절은 Android 13 (API 33) 이상 지원**
 
 | 다운로드 채널 | 링크 | 안내 |
 | :--- | :--- | :--- |
-| **GitHub Releases (추천)** | [InfiniteLauncher-v1.1-release.apk 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 공식 직링크 · 앱 내 원탭 업데이트 확인 지원 |
+| **GitHub Releases (추천)** | [InfiniteLauncher-v1.2-release.apk 다운로드](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 공식 직링크 · 앱 내 원탭 업데이트 확인 지원 |
 | **123Pan** | [다운로드 바로가기](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | 비밀번호: `ginn` |
 | **Baidu Netdisk** | [다운로드 바로가기](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | 비밀번호: `ginn` |
 | **Quark Drive** | [다운로드 바로가기](https://pan.quark.cn/s/2ae201b7d08f) | 비밀번호 없음 |

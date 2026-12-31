@@ -17,7 +17,7 @@
 [![Languages](https://img.shields.io/badge/Languages-5%20(簡%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#多言語対応)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[v1.1 正式版をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [実機デモ動画](#実機アニメーションデモ) · [デュアルテーマ](#デュアルビジュアルテーマliquid-glass--material-you) · [多彩なレイアウト](#自在なアイコン形状と空間レイアウト) · [ダウンロード先](#ダウンロードとインストール)
+[v1.2 正式版をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [実機デモ動画](#実機アニメーションデモ) · [デュアルテーマ](#デュアルビジュアルテーマliquid-glass--material-you) · [多彩なレイアウト](#自在なアイコン形状と空間レイアウト) · [ダウンロード先](#ダウンロードとインストール)
 
 </div>
 
@@ -212,12 +212,12 @@
 
 ## ダウンロードとインストール
 
-- **公式署名バージョン**：`v1.1`（固定リリース署名のため、今後のアップデートもレイアウトを保持したまま上書き更新可能）
+- **公式署名バージョン**：`v1.2`（固定リリース署名のため、今後のアップデートもレイアウトを保持したまま上書き更新可能）
 - **対応 OS**：Android 10（API 29）以上（**Liquid Glass リアルタイム光学屈折は Android 13 / API 33 以上**）
 
 | ダウンロード先 | リンク | 備考 |
 | :--- | :--- | :--- |
-| **GitHub Releases（推奨）** | [InfiniteLauncher-v1.1-release.apk をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 公式直リンク・アプリ内更新チェック対応 |
+| **GitHub Releases（推奨）** | [InfiniteLauncher-v1.2-release.apk をダウンロード](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 公式直リンク・アプリ内更新チェック対応 |
 | **123Pan** | [ダウンロードページへ](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | パスコード：`ginn` |
 | **Baidu Netdisk** | [ダウンロードページへ](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | パスコード：`ginn` |
 | **Quark Drive** | [ダウンロードページへ](https://pan.quark.cn/s/2ae201b7d08f) | パスコード不要 |

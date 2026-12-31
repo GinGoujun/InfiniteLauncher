@@ -17,7 +17,7 @@
 [![Languages](https://img.shields.io/badge/Languages-5%20(简%2F繁%2FEN%2F日%2F韓)-f59e0b?style=flat-square)](#多語言支援)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[立即下載 v1.1 正式版](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [動態實機演示](#實機動態演示) · [雙主題視覺系統](#雙主題視覺系統liquid-glass--material-you) · [多形態畫布](#百變形態與排布方式) · [雲端硬碟下載](#下載與安裝)
+[立即下載 v1.2 正式版](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [動態實機演示](#實機動態演示) · [雙主題視覺系統](#雙主題視覺系統liquid-glass--material-you) · [多形態畫布](#百變形態與排布方式) · [雲端硬碟下載](#下載與安裝)
 
 </div>
 
@@ -212,12 +212,12 @@
 
 ## 下載與安裝
 
-- **正式簽章版本號**：`v1.1`（固定正式金鑰簽章，後續新版本皆可直接覆蓋升級，完整保留桌面配置）
+- **正式簽章版本號**：`v1.2`（固定正式金鑰簽章，後續新版本皆可直接覆蓋升級，完整保留桌面配置）
 - **最低系統需求**：Android 10（API 29）以上；**Liquid Glass 即時折射效果需 Android 13（API 33）以上**
 
 | 下載管道 | 連結 | 提取碼 / 說明 |
 | :--- | :--- | :--- |
-| **GitHub Releases（推薦）** | [下載 InfiniteLauncher-v1.1-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 官方直連，支援應用程式內一鍵檢查更新 |
+| **GitHub Releases（推薦）** | [下載 InfiniteLauncher-v1.2-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | 官方直連，支援應用程式內一鍵檢查更新 |
 | **123 雲端硬碟** | [點擊前往下載](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | 提取碼：`ginn` |
 | **百度網盤** | [點擊前往下載](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | 提取碼：`ginn` |
 | **夸克網盤** | [點擊前往下載](https://pan.quark.cn/s/2ae201b7d08f) | 免提取碼，直達下載 |

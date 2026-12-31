@@ -17,7 +17,7 @@
 [![Languages](https://img.shields.io/badge/Languages-5%20(ZH%2FTW%2FEN%2FJA%2FKO)-f59e0b?style=flat-square)](#multi-language-support)
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-AGSL%20Shader-38bdf8?style=flat-square)](https://github.com/GinGoujun/InfiniteLauncher)
 
-[Download v1.1 Release](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [Live Demos](#live-demos) · [Dual Visual Themes](#dual-visual-themes-liquid-glass--material-you) · [Layouts & Shapes](#flexible-shapes--spatial-layouts) · [Download Mirrors](#download--installation)
+[Download v1.2 Release](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) · [Live Demos](#live-demos) · [Dual Visual Themes](#dual-visual-themes-liquid-glass--material-you) · [Layouts & Shapes](#flexible-shapes--spatial-layouts) · [Download Mirrors](#download--installation)
 
 </div>
 
@@ -212,12 +212,12 @@ Includes **5 full built-in UI languages** (follows system locale by default; swi
 
 ## Download & Installation
 
-- **Signed Official Release**: `v1.1` (consistent release keystore—future updates install cleanly over existing data without losing your layout)
+- **Signed Official Release**: `v1.2` (consistent release keystore—future updates install cleanly over existing data without losing your layout)
 - **Requirements**: Android 10 (API 29)+ · **Liquid Glass real-time optical shader requires Android 13 (API 33)+**
 
 | Mirror | Link | Notes |
 | :--- | :--- | :--- |
-| **GitHub Releases (Recommended)** | [Download InfiniteLauncher-v1.1-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | Official direct APK + in-app update checker |
+| **GitHub Releases (Recommended)** | [Download InfiniteLauncher-v1.2-release.apk](https://github.com/GinGoujun/InfiniteLauncher/releases/latest) | Official direct APK + in-app update checker |
 | **123Pan** | [Open Download Link](https://1814865514.share.123pan.cn/123pan/YYjcVv-vsieH?pwd=ginn#) | Code: `ginn` |
 | **Baidu Netdisk** | [Open Download Link](https://pan.baidu.com/s/15fmN1rKDTHNk5OT7xbIvhA?pwd=ginn) | Code: `ginn` |
 | **Quark Drive** | [Open Download Link](https://pan.quark.cn/s/2ae201b7d08f) | Direct link |
